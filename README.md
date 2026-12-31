@@ -12,11 +12,13 @@
 ![Framer Motion](https://img.shields.io/badge/Framer_Motion-11-0055FF?style=flat-square&logo=framer&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-6-646CFF?style=flat-square&logo=vite&logoColor=white)
 
-[Features](#-features) • [Tech Stack](#-tech-stack) • [Getting Started](#-getting-started) • [Project Structure](#-project-structure) • [Screenshots](#-screenshots)
+[Features](#-features) • [Tech Stack](#-tech-stack) • [Getting Started](#-getting-started) • [Project Structure](#-project-structure) • [Screen descriptions](#-screen-descriptions)
 
 </div>
 
 ---
+
+> **Repository status** — This checkout contains the project description only. The storefront source, build configuration and screenshots are not included.
 
 ## ✨ Features
 
@@ -59,46 +61,20 @@
 
 ## 🚀 Getting Started
 
-### Prerequisites
+To read the project overview locally, clone this repository.
 
-- **Node.js** 18+ installed
-- **npm** or **yarn** package manager
-
-### Installation
-
-```bash
-# Clone the repository
-git clone https://github.com/your-username/ember-bloom.git
+```sh
+git clone https://github.com/JimmyWarner9/ember-bloom.git
 cd ember-bloom
-
-# Install dependencies
-npm install
-
-# Start the development server
-npm run dev
 ```
 
-The app will be available at `http://localhost:3000`
-
-### Build for Production
-
-```bash
-# Build optimized production bundle
-npm run build
-
-# Preview the production build
-npm run preview
-```
-
-### Type Checking
-
-```bash
-npm run typecheck
-```
+Open `README.md` in a Markdown viewer. There is no `package.json` on `main`, so this checkout cannot install or run the storefront. A runnable release would need the application source, dependency manifest, build configuration and referenced assets.
 
 ---
 
 ## 📁 Project Structure
+
+The following tree describes the intended application layout.
 
 ```
 ember-bloom/
@@ -115,7 +91,7 @@ ember-bloom/
 
 ---
 
-## 📸 Screenshots
+## 📸 Screen descriptions
 
 ### Hero Section
 Dark, immersive hero with gradient overlay and call-to-action.
@@ -178,7 +154,7 @@ Multi-step checkout with order summary, shipping form, and simulated payment.
 
 ## 📄 License
 
-This project is open source and available under the [MIT License](LICENSE).
+This project is open source and available under the MIT License.
 
 ---
 
